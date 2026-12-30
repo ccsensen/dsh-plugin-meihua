@@ -1,0 +1,36 @@
+{
+  "name": "dsh-plugin-meihua",
+  "version": "0.1.0-preview.1",
+  "description": "梅花易数智能分析插件，支持起卦、体用生克、旺衰分析及应期判断",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "bin": {
+    "meihua-mcp": "./mcp.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "mcp.mjs",
+    "cordis.patch.yml",
+    "src/",
+    "runtime/",
+    "skills/",
+    "requirements.txt",
+    "USAGE.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": "0.2.1-rc.5 || 0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.76",
+    "ajv": "^8.17.1"
+  }
+}

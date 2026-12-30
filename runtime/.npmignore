@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+mcp-data/
+/plum/horary_timing/sources.json
+/plum/library/classic-translations.json
+/plum/library/corpus.json
+/plum/library/lunar-months.json
+/plum/library/timing-score-v1.json
+/plum/resources/calendar/newmoon-critical.json
+/plum/resources/calendar/solar-terms-1850-2149.three-source.v1.json
+/plum/resources/calendar/timezones.zip

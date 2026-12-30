@@ -1,0 +1,24 @@
+{
+  "upstream": "https://github.com/hhszzzz/taibu",
+  "commit": "e8f636972a6fdb14f2a532ee223101f889ab4820",
+  "license": "MIT",
+  "rule_version": "meihua.calendar-v2",
+  "source_sha256": {
+    "src/domains/meihua/calculate.ts": "b5b5bd97d7037cc7cd65fbcb90d1ec812236ec93f7af4f40c2fbf8b77fa3bf65",
+    "src/data/hexagrams.ts": "16799036b637efd15ce53aad529437ee30ff77dd703b649c849fcbc6a35faaa1",
+    "LICENSE": "e731f1e0cbf272f19af67d6b841c4ed13a79b8ef845f77ece1d14e56f0d49d95"
+  },
+  "changes": [
+    "Only time/number_pair/number_triplet; no other domains or pinyin dependency",
+    "Changed interaction/season use changed moving trigram, not full-hexagram element",
+    "No aggregate judgement or date prediction",
+    "Calendar timezone fixed UTC+08:00, with Asia/Shanghai geographic zone and preserved actual civil/UTC instant; lunar casting and solar-term Ganzhi separately declared",
+    "Calendrical wall-clock fields passed directly to lunar-javascript; avoid native Date DST normalization",
+    "2026-11-04 clock-v2: explicit-offset instant -> fixed UTC+08 calendar fields; retain civil/UTC provenance; reject implicit Shanghai gap/fold.",
+    "2026-11-23 clock-v3: time casting takes explicit local wall fields for lunar date and hour; Ganzhi and month season still use fixed UTC+08 calendar fields for the instant. Removed runner process TZ override.",
+    "2026-11-23 clock-v3: the standalone Meihua product also uses the specified cast_time offset for local number selection. For 2025-01-16T20:30:00-05:00, total/hour change from 41/6 to 45/11. Explicit UTC+08:00 and the product's Shanghai current-time mode retain their previous calculations.",
+    "2026-11-23 clock-v3: time casting adds question_seq minus one to the lower trigram and moving line sum (lower_and_line), or to both sums (all). Number methods are unaffected.",
+    "2026-11-24 seq-v4: default all adds question_seq minus one to the year-month-day sum. lower_and_line is available as a rollback. Time metadata records the addend and flags the congruent hour under all. The dialogue tool caps same-asker time sequences at eight. Sequence handling is a platform convention with no attested source.",
+    "Use host calendar_facts.v2 for standard-time casting numbers and pillars, with absolute jie crossings."
+  ]
+}
